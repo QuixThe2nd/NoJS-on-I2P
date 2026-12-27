@@ -3,6 +3,9 @@
 	"name": "NoJS on I2P",
 	"version": "1.0.2",
 	"description": "Disables JavaScript on .i2p domains",
+	"icons": {
+		"48": "icons/icon-48.png"
+	},
 	"permissions": ["webRequest", "webRequestBlocking", "*://*.i2p/*", "storage"],
 	"background": {
 		"scripts": ["whitelist.js", "background.js"]
