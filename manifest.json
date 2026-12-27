@@ -1,18 +1,29 @@
 {
 	"manifest_version": 2,
 	"name": "NoJS on I2P",
-	"version": "1.0.2",
+	"version": "1.1",
 	"description": "Disables JavaScript on .i2p domains",
+	"icons": {
+		"48": "icons/icon-48.png"
+	},
 	"permissions": ["webRequest", "webRequestBlocking", "*://*.i2p/*", "storage"],
 	"background": {
-		"scripts": ["background.js"]
+		"scripts": ["whitelist.js", "background.js", "button.js"]
+	},
+	"browser_action": {
+		"default_icon": "icons/icon-48.png",
+		"default_title": "NoJS on I2P"
 	},
 	"options_ui": {
-		"page": "options.html"
+		"page": "options.html",
+		"browser_style": false
 	},
 	"browser_specific_settings": {
 		"gecko": {
-			"id": "{6b33049f-ac94-4523-a177-0fd002b680ae}"
+			"id": "{6b33049f-ac94-4523-a177-0fd002b680ae}",
+			"data_collection_permissions": {
+				"required": ["none"]
+			}
 		}
 	}
 }
